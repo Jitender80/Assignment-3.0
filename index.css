@@ -1,0 +1,177 @@
+@font-face {
+    font-family: kill;
+    src: url(./High\ Crush.otf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100vh;
+    width: 100vw;
+
+}
+.main{
+    height: 100vh;
+    width: 100vw;
+    background:#ec1414;
+    
+}
+.card{
+    height: 600px;
+    width: 900px;
+    background: #b50d0d;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 20px;
+    box-shadow: 0 6px 18px rgba(241, 240, 240, 0.5);
+    padding: 20px;
+    overflow: hidden;
+} 
+.card .navbar{
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+    
+
+.nav1 a{
+   
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    font-family: kill;
+    padding: 50px 30px;
+    
+}
+.nav2 a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    font-family: kill;
+    padding: 50px 30px;
+
+}
+.main #font1{
+    position: absolute;
+    top: 16%;
+    left: 10%;
+    font-size: 100px;
+    font-family: kill;
+    color: #fff;
+    
+    
+}
+.main h3{
+    position: absolute;
+    top: 32%;
+    left: 10%;
+    font-size: 50px;
+    font-family: kill;
+    color: #fff;
+}    
+.main #font2{
+    position: absolute;
+    top: 40%;
+    left: 10%;
+    font-size: 100px;
+    font-family: kill;
+    color: #fff;
+}
+.card img{
+    position: absolute;
+    bottom: 0%;
+    left: -5%;
+    height: 590px;
+    object-fit: contain;
+    image-rendering:-webkit-optimize-contrast; /* For Chrome */
+    image-rendering: crisp-edges; /* For pixel art or icons */
+   image-rendering: high-quality;
+}
+.card >button{
+    position: absolute;
+    bottom: 25%;
+    left: 10%;
+    padding: 10px 30px;
+    font-size: 15px;
+    border: 2px solid rgba(255,255,255,0.85);
+    clip-path: polygon(0 0, 76% 0, 100% 100%, 22% 100%);
+    color: #E63635;
+    font-weight: 600;
+
+}
+.email{
+    position: absolute;
+    bottom: 15%;
+    left: 10%;
+    display: flex;
+    gap: 20px;
+    
+}
+.email input{
+     padding: 12px 22px;
+    width: 280px;
+    height: 48px;
+    border: 2px solid #fff;
+    background: transparent;
+    color: #fff;
+    font-size: 18px;
+    outline: none;
+    box-sizing: border-box;
+    /* right-side bevel */
+    clip-path: polygon(0 0, 76% 0, 100% 100%, 22% 100%);
+    z-index: 2;
+   
+}
+.email input::placeholder{
+    color: rgba(255,255,255,0.7);
+    align-items: center;
+    padding: 20px;
+}
+
+.email button{
+    padding: 10px 40px;
+    background: #f5f1f1;
+    border: 2px solid rgba(255,255,255,0.85);
+    clip-path: polygon(0 0, 76% 0, 100% 100%, 22% 100%);
+    cursor: pointer;
+}
+.email button img{
+    width: 20px;
+    height: 20px;
+    display: block;
+    object-fit: contain;
+}
+
+.buttom{
+     display: flex;
+    position: absolute;
+    bottom: 5%;
+    left: 10%;
+    right: 10%;             /* added: stretch container to both sides */
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+    gap: 10px;
+    
+}
+.buttom p{
+    width: 200px;
+    font-size: 10px;
+    font-family: kill;
+}
+.social{
+    display: flex;
+    gap: 20px;
+    font-family: kill;
+    font-weight: -100;
+    font-size: 10px;
+    
+}
